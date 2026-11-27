@@ -1,0 +1,16 @@
+{
+  "name": "MatterDeviceProvider",
+  "version": "1.0.0",
+  "description": "Matter device identity (Basic Information) and setup codes (passcode, discriminator, SPAKE2+) for ESP32 esp_matter projects, configured with MATTER_DEVICE_* build flags and installed before the Matter stack starts. Prints the pairing codes and checks them against the build flags.",
+  "keywords": ["matter", "esp32", "esp-matter", "commissioning", "setup-code"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/falalurahman/matter-device-provider.git"
+  },
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["espressif32"],
+  "headers": ["MatterDeviceProvider.h", "SetupCodes.h"],
+  "export": {
+    "exclude": ["test", ".pio", "platformio.ini"]
+  }
+}
